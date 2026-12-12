@@ -1,0 +1,62 @@
+[
+  {
+    "question": "How well did the primary visual geometry architecture perform on the test set?",
+    "expected": "98.18"
+  },
+  {
+    "question": "How many CT scan images were used in the dataset?",
+    "expected": "1097"
+  },
+  {
+    "question": "How many patients were the CT images derived from?",
+    "expected": "110"
+  },
+  {
+    "question": "What activation function is used in the convolutional layers?",
+    "expected": "relu"
+  },
+  {
+    "question": "Which algorithm updates the network weights based on moving averages of gradients?",
+    "expected": "adam"
+  },
+  {
+    "question": "What pixel dimensions were the images scaled to before entering the network?",
+    "expected": "224"
+  },
+  {
+    "question": "What technique was used to interpret model decisions?",
+    "expected": "grad-cam"
+  },
+  {
+    "question": "How many images were in the malignant category?",
+    "expected": "450"
+  },
+  {
+    "question": "What loss function is utilized to optimize the model's predictions?",
+    "expected": "categorical cross-entropy"
+  },
+  {
+    "question": "What dataset was used to initialize the model's pre-trained weights?",
+    "expected": "imagenet"
+  },
+  {
+    "question": "What percentage of the dataset was used for testing?",
+    "expected": "10"
+  },
+  {
+    "question": "What is the capital of France?",
+    "expected": "don't know"
+  },
+  {
+    "question": "Who is the CEO of OpenAI?",
+    "expected": "don't know"
+  },
+  {
+    "question": "How does the VGG19 model perform on this specific dataset?",
+    "expected": "don't know"
+  },
+  {
+    "question": "What is the recipe for baking a chocolate cake?",
+    "expected": "don't know"
+  }
+]
