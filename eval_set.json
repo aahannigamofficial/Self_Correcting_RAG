@@ -1,62 +1,90 @@
 [
   {
-    "question": "How well did the primary visual geometry architecture perform on the test set?",
-    "expected": "98.18"
+    "question": "Which version of the YOLO architecture was proposed in the SACL research?",
+    "expected": "yolov11"
   },
   {
-    "question": "How many CT scan images were used in the dataset?",
+    "question": "Which specific dataset was used for lung nodule detection in the SACL paper?",
+    "expected": "luna25"
+  },
+  {
+    "question": "What does the acronym SACL stand for in this context?",
+    "expected": "scale-adaptive curriculum learning"
+  },
+  {
+    "question": "What training data percentages were tested in the curriculum learning study?",
+    "expected": "100%, 50%, 20%, and 10%"
+  },
+  {
+    "question": "What was the mAP50 score achieved by SACL when using only 10% of the training data?",
+    "expected": "55.61%"
+  },
+  {
+    "question": "In the hybrid model, what network was used to verify the initially detected nodules?",
+    "expected": "capsnet"
+  },
+  {
+    "question": "Which two datasets were used in the capsule network hybrid study?",
+    "expected": "lidc-idri and lung-pet-ct-dx"
+  },
+  {
+    "question": "What was the accuracy of the Cropped Image CapsNet?",
+    "expected": "95.57%"
+  },
+  {
+    "question": "What was the overall detection accuracy of the hybrid YOLO-CapsNet model?",
+    "expected": "89.98%"
+  },
+  {
+    "question": "How well did the VGG16 architecture perform on the test set?",
+    "expected": "98.18%"
+  },
+  {
+    "question": "How many CT scan images were used in the VGG16 dataset?",
     "expected": "1097"
   },
   {
-    "question": "How many patients were the CT images derived from?",
+    "question": "How many patients were the CT images collected from?",
     "expected": "110"
   },
   {
-    "question": "What activation function is used in the convolutional layers?",
-    "expected": "relu"
-  },
-  {
-    "question": "Which algorithm updates the network weights based on moving averages of gradients?",
+    "question": "Which optimizer updates the network weights using moving averages of gradients?",
     "expected": "adam"
   },
   {
-    "question": "What pixel dimensions were the images scaled to before entering the network?",
-    "expected": "224"
+    "question": "Which YOLO model achieved the best performance in the 5-version comparison?",
+    "expected": "yolov8"
   },
   {
-    "question": "What technique was used to interpret model decisions?",
-    "expected": "grad-cam"
+    "question": "How many different YOLO versions were compared in the YOLOv8 study?",
+    "expected": "5"
   },
   {
-    "question": "How many images were in the malignant category?",
-    "expected": "450"
+    "question": "What was the precision score of YOLOv8?",
+    "expected": "90.32%"
   },
   {
-    "question": "What loss function is utilized to optimize the model's predictions?",
-    "expected": "categorical cross-entropy"
+    "question": "What was the recall score of YOLOv8?",
+    "expected": "84.91%"
   },
   {
-    "question": "What dataset was used to initialize the model's pre-trained weights?",
-    "expected": "imagenet"
-  },
-  {
-    "question": "What percentage of the dataset was used for testing?",
-    "expected": "10"
+    "question": "What image size was used for training the YOLO models?",
+    "expected": "640"
   },
   {
     "question": "What is the capital of France?",
     "expected": "don't know"
   },
   {
-    "question": "Who is the CEO of OpenAI?",
-    "expected": "don't know"
-  },
-  {
-    "question": "How does the VGG19 model perform on this specific dataset?",
+    "question": "Who wrote the novel '1984'?",
     "expected": "don't know"
   },
   {
     "question": "What is the recipe for baking a chocolate cake?",
+    "expected": "don't know"
+  },
+  {
+    "question": "How does the ResNet50 model perform compared to VGG16 on the LUNA25 dataset?",
     "expected": "don't know"
   }
 ]
